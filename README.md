@@ -1,5 +1,7 @@
 # 网站留言通知 · site-inquiry-notify
 
+> **English summary** — A drop-in "form submit → WeCom (Enterprise WeChat) group bot" notifier for indie sites and small B2B shops. It ships as a reusable Agent Skill (`SKILL.md`), a zero-dependency Python 3 sender, and a Cloudflare Pages Functions example that stores the lead and pushes it to a group chat. WeCom is a China-only product, so the detailed docs are written in Chinese.
+
 给独立站、小外贸站、个人项目用的「表单提交 → 企业微信秒推」方案。仓库本身是一个可复用的 Agent Skill（`SKILL.md`），也是一份能直接抄的实操手册。
 
 有客户在网站留了言，你不想天天开后台看，就想手机「叮」一下——这套东西干的就是这件事。
